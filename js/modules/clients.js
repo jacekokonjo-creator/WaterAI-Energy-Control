@@ -84,7 +84,23 @@ const ClientsModule = {
     this._persist();   // w tle; błąd zgłosi alertem, dane i tak są w lustrze lokalnym
   },
 
-  async _persist() {
+  // Serializacja zapisu (jak w supabase-bridge v1.2.0): równoległe saveAll
+  // podwójnie insertowały tego samego klienta (incydent 2026-12-07, import forHeat).
+  _persist() {
+    this._dirty = true;
+    if (this._persisting) return this._persisting;
+    const runner = (async () => {
+      while (this._dirty) {
+        this._dirty = false;
+        await this._persistOnce();
+      }
+      this._persisting = null;
+    })();
+    this._persisting = runner;
+    return runner;
+  },
+
+  async _persistOnce() {
     const sb = this._sb();
     if (!sb) return;
     const seen = {};

@@ -84,7 +84,8 @@
         const q = E.convert(Number(r.value || 0), r.unit || unitOut, unitOut);
         if (q == null) { skipped.push(r); return null; }
         const factor = Number(r.value) ? q / Number(r.value) : 1;   // jedn. odczytu → jedn. obiektu
-        const price = r.unitCost != null ? Number(r.unitCost) / factor : null;
+        // cena zmienna z faktury; gdy jej brak — cena energii z karty obiektu (w jednostce obiektu)
+        const price = r.unitCost != null ? Number(r.unitCost) / factor : (Number(o.energyPrice) > 0 ? Number(o.energyPrice) : null);
         return { id: r.id, from: String(r.periodFrom).slice(0, 10), to: String(r.periodTo).slice(0, 10), q, price,
                  invoice: r.invoiceNumber || '', source: r.dataSource || 'INVOICE', currency: r.currency || o.currency || 'PLN' };
       })
