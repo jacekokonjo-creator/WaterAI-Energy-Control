@@ -982,67 +982,67 @@ footer: ["Water AI · waterai.sk · info@waterai.sk", "Die Darstellung dient der
   "use strict";
   var host = document.getElementById("landing-doc");
   if (!host) return;
-  var detailed = false, current = null;
+  var current = null;
 
   var CSS = [
-    '#landing-doc{background:#fff;border:1px solid rgba(42,109,181,.12);border-radius:14px;',
+    '.landing-doc{background:#fff;border:1px solid rgba(42,109,181,.12);border-radius:14px;',
     'box-shadow:0 10px 34px rgba(23,58,92,.09);padding:32px 34px 26px;text-align:left;',
     'font-family:inherit;color:#1e2a36;max-width:none}',
-    '#landing-doc .eyebrow{font-size:10.5px;font-weight:800;letter-spacing:1.3px;text-transform:uppercase;color:#12a3a3;margin:0 0 6px}',
-    '#landing-doc h1{font-size:27px;line-height:1.2;font-weight:800;margin:0 0 5px;letter-spacing:-.5px;color:#1e2a36}',
-    '#landing-doc .lede{font-size:13.5px;color:#3c4956;margin:0 0 18px}',
-    '#landing-doc h2{font-size:14px;font-weight:800;color:#2a6db5;margin:20px 0 7px;display:flex;align-items:baseline;gap:9px}',
-    '#landing-doc h2 .num{font-size:13px;font-weight:400;color:#9fb6cd;margin-right:9px}',
-    '#landing-doc h3{font-size:12.5px;font-weight:800;color:#1e2a36;margin:14px 0 5px}',
-    '#landing-doc p{margin:0 0 9px;font-size:13px;line-height:1.5;color:#3c4956}',
-    '#landing-doc strong{color:#1e2a36}',
-    '#landing-doc ul{margin:0 0 10px;padding-left:18px}',
-    '#landing-doc li{font-size:13px;line-height:1.5;color:#3c4956;margin-bottom:4px}',
-    '#landing-doc .fine{font-size:11.5px;color:#6b7b8a;line-height:1.55}',
-    '#landing-doc table{width:100%;border-collapse:collapse;margin:6px 0 12px;font-size:12px}',
-    '#landing-doc th{background:#e8f0f8;color:#2a6db5;font-weight:800;text-align:left;padding:7px 9px;border-bottom:1.5px solid #2a6db5}',
-    '#landing-doc td{padding:7px 9px;border-bottom:1px solid #d8e2ec;color:#3c4956;vertical-align:top}',
-    '#landing-doc td.sym{font-family:Georgia,Cambria,serif;font-size:13px;color:#1e2a36;white-space:nowrap}',
-    '#landing-doc .sym{font-family:Georgia,Cambria,serif}',
-    '#landing-doc .formulas{background:#eef3f9;border-left:3px solid #2a6db5;padding:12px 16px;margin:8px 0 10px}',
-    '#landing-doc .formulas div{font-family:Georgia,Cambria,serif;font-size:14px;line-height:2;color:#1e2a36}',
-    '#landing-doc .formulas b{font-family:inherit;font-size:12px;font-weight:800;margin-right:8px}',
-    '#landing-doc .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:12px 0 14px}',
-    '#landing-doc .card{background:#eef3f9;border-top:3px solid #2a6db5;padding:12px 13px;border-radius:0}',
-    '#landing-doc .card b{display:block;font-size:13px;color:#1d5290;margin-bottom:3px}',
-    '#landing-doc .card span{font-size:11.5px;color:#3c4956;line-height:1.5}',
-    '#landing-doc .callout{border:1px solid #d8e2ec;border-left:4px solid #2a6db5;background:#f8fbfe;padding:11px 14px;margin:10px 0 12px}',
-    '#landing-doc .callout.warn{border-left-color:#c4703a;background:#fdf4ed}',
-    '#landing-doc .callout p:last-child{margin-bottom:0}',
-    '#landing-doc .steps{counter-reset:s;margin:8px 0 12px;padding:0;list-style:none}',
-    '#landing-doc .steps>li{counter-increment:s;position:relative;padding:0 0 10px 34px;margin:0;font-size:13px}',
-    '#landing-doc .steps>li::before{content:counter(s);position:absolute;left:0;top:1px;width:22px;height:22px;',
+    '.landing-doc .eyebrow{font-size:10.5px;font-weight:800;letter-spacing:1.3px;text-transform:uppercase;color:#12a3a3;margin:0 0 6px}',
+    '.landing-doc h1{font-size:27px;line-height:1.2;font-weight:800;margin:0 0 5px;letter-spacing:-.5px;color:#1e2a36}',
+    '.landing-doc .lede{font-size:13.5px;color:#3c4956;margin:0 0 18px}',
+    '.landing-doc h2{font-size:14px;font-weight:800;color:#2a6db5;margin:20px 0 7px;display:flex;align-items:baseline;gap:9px}',
+    '.landing-doc h2 .num{font-size:13px;font-weight:400;color:#9fb6cd;margin-right:9px}',
+    '.landing-doc h3{font-size:12.5px;font-weight:800;color:#1e2a36;margin:14px 0 5px}',
+    '.landing-doc p{margin:0 0 9px;font-size:13px;line-height:1.5;color:#3c4956}',
+    '.landing-doc strong{color:#1e2a36}',
+    '.landing-doc ul{margin:0 0 10px;padding-left:18px}',
+    '.landing-doc li{font-size:13px;line-height:1.5;color:#3c4956;margin-bottom:4px}',
+    '.landing-doc .fine{font-size:11.5px;color:#6b7b8a;line-height:1.55}',
+    '.landing-doc table{width:100%;border-collapse:collapse;margin:6px 0 12px;font-size:12px}',
+    '.landing-doc th{background:#e8f0f8;color:#2a6db5;font-weight:800;text-align:left;padding:7px 9px;border-bottom:1.5px solid #2a6db5}',
+    '.landing-doc td{padding:7px 9px;border-bottom:1px solid #d8e2ec;color:#3c4956;vertical-align:top}',
+    '.landing-doc td.sym{font-family:Georgia,Cambria,serif;font-size:13px;color:#1e2a36;white-space:nowrap}',
+    '.landing-doc .sym{font-family:Georgia,Cambria,serif}',
+    '.landing-doc .formulas{background:#eef3f9;border-left:3px solid #2a6db5;padding:12px 16px;margin:8px 0 10px}',
+    '.landing-doc .formulas div{font-family:Georgia,Cambria,serif;font-size:14px;line-height:2;color:#1e2a36}',
+    '.landing-doc .formulas b{font-family:inherit;font-size:12px;font-weight:800;margin-right:8px}',
+    '.landing-doc .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:12px 0 14px}',
+    '.landing-doc .card{background:#eef3f9;border-top:3px solid #2a6db5;padding:12px 13px;border-radius:0}',
+    '.landing-doc .card b{display:block;font-size:13px;color:#1d5290;margin-bottom:3px}',
+    '.landing-doc .card span{font-size:11.5px;color:#3c4956;line-height:1.5}',
+    '.landing-doc .callout{border:1px solid #d8e2ec;border-left:4px solid #2a6db5;background:#f8fbfe;padding:11px 14px;margin:10px 0 12px}',
+    '.landing-doc .callout.warn{border-left-color:#c4703a;background:#fdf4ed}',
+    '.landing-doc .callout p:last-child{margin-bottom:0}',
+    '.landing-doc .steps{counter-reset:s;margin:8px 0 12px;padding:0;list-style:none}',
+    '.landing-doc .steps>li{counter-increment:s;position:relative;padding:0 0 10px 34px;margin:0;font-size:13px}',
+    '.landing-doc .steps>li::before{content:counter(s);position:absolute;left:0;top:1px;width:22px;height:22px;',
     'background:#2a6db5;color:#fff;font-size:11.5px;font-weight:800;display:flex;align-items:center;justify-content:center}',
-    '#landing-doc .steps b{display:block;font-size:12.5px;color:#1e2a36}',
-    '#landing-doc .steps span{font-size:12px;color:#3c4956}',
-    '#landing-doc .chartwrap{background:#fff;border:1px solid #d8e2ec;padding:10px 12px 6px;margin:10px 0 12px}',
-    '#landing-doc .chartwrap svg{width:100%;height:auto;display:block;font-family:inherit}',
-    '#landing-doc .switchbar{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;',
+    '.landing-doc .steps b{display:block;font-size:12.5px;color:#1e2a36}',
+    '.landing-doc .steps span{font-size:12px;color:#3c4956}',
+    '.landing-doc .chartwrap{background:#fff;border:1px solid #d8e2ec;padding:10px 12px 6px;margin:10px 0 12px}',
+    '.landing-doc .chartwrap svg{width:100%;height:auto;display:block;font-family:inherit}',
+    '.landing-doc .switchbar{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;',
     'background:#eef3f9;border:1px solid #d8e2ec;border-left:4px solid #2a6db5;padding:13px 16px;margin:0 0 20px}',
-    '#landing-doc .switchbar p{margin:0;font-size:12px;max-width:60ch}',
-    '#landing-doc .toggle{display:inline-flex;align-items:center;gap:10px;border:1.5px solid #2a6db5;background:#fff;',
+    '.landing-doc .switchbar p{margin:0;font-size:12px;max-width:60ch}',
+    '.landing-doc .toggle{display:inline-flex;align-items:center;gap:10px;border:1.5px solid #2a6db5;background:#fff;',
     'color:#1d5290;font:inherit;font-size:11.5px;font-weight:800;letter-spacing:.7px;text-transform:uppercase;',
     'padding:9px 15px;cursor:pointer;flex:none;border-radius:0}',
-    '#landing-doc .toggle[aria-pressed="true"]{background:#2a6db5;color:#fff}',
-    '#landing-doc .toggle .track{width:32px;height:16px;border-radius:9px;background:#c3d3e3;position:relative;flex:none}',
-    '#landing-doc .toggle[aria-pressed="true"] .track{background:rgba(255,255,255,.45)}',
-    '#landing-doc .toggle .knob{position:absolute;top:2px;left:2px;width:12px;height:12px;border-radius:50%;',
+    '.landing-doc .toggle[aria-pressed="true"]{background:#2a6db5;color:#fff}',
+    '.landing-doc .toggle .track{width:32px;height:16px;border-radius:9px;background:#c3d3e3;position:relative;flex:none}',
+    '.landing-doc .toggle[aria-pressed="true"] .track{background:rgba(255,255,255,.45)}',
+    '.landing-doc .toggle .knob{position:absolute;top:2px;left:2px;width:12px;height:12px;border-radius:50%;',
     'background:#fff;box-shadow:0 1px 2px rgba(0,0,0,.3);transition:transform .18s ease}',
-    '#landing-doc .toggle[aria-pressed="true"] .knob{transform:translateX(16px)}',
-    '#landing-doc .detail{display:grid;grid-template-rows:0fr;transition:grid-template-rows .3s ease}',
-    '#landing-doc.detailed .detail{grid-template-rows:1fr}',
-    '#landing-doc .detail>.inner{overflow:hidden;min-height:0}',
-    '#landing-doc .detail>.inner>.wrap{border-left:2px solid #bcd3ea;padding:2px 0 2px 14px;margin:6px 0 14px}',
-    '#landing-doc .tag{display:inline-block;font-size:9.5px;font-weight:800;letter-spacing:.9px;text-transform:uppercase;',
+    '.landing-doc .toggle[aria-pressed="true"] .knob{transform:translateX(16px)}',
+    '.landing-doc .detail{display:grid;grid-template-rows:0fr;transition:grid-template-rows .3s ease}',
+    '.landing-doc.detailed .detail{grid-template-rows:1fr}',
+    '.landing-doc .detail>.inner{overflow:hidden;min-height:0}',
+    '.landing-doc .detail>.inner>.wrap{border-left:2px solid #bcd3ea;padding:2px 0 2px 14px;margin:6px 0 14px}',
+    '.landing-doc .tag{display:inline-block;font-size:9.5px;font-weight:800;letter-spacing:.9px;text-transform:uppercase;',
     'color:#2a6db5;background:#e8f0f8;padding:3px 7px;margin-bottom:7px}',
-    '#landing-doc .short-only{display:block}',
-    '#landing-doc.detailed .short-only{display:none}',
-    '@media (prefers-reduced-motion:reduce){#landing-doc *{transition:none!important}}'
+    '.landing-doc .short-only{display:block}',
+    '.landing-doc.detailed .short-only{display:none}',
+    '@media (prefers-reduced-motion:reduce){.landing-doc *{transition:none!important}}'
   ].join('');
   var st = document.createElement("style");
   st.textContent = CSS;
@@ -1124,44 +1124,70 @@ footer: ["Water AI · waterai.sk · info@waterai.sk", "Die Darstellung dient der
     return el("p", null, String(v));
   }
 
+  // Strona logowania: tylko nagłówek, wstęp i trzy karty. Pełny opis metody
+  // (wzory, dane, kroki rozliczenia) jest dostępny dopiero po zalogowaniu —
+  // moduł „Metoda rozliczeń" (renderFull poniżej).
+  function renderHeader(t, target) {
+    target.appendChild(el("p", "eyebrow", t.eyebrow));
+    target.appendChild(el("h1", null, t.h1));
+    target.appendChild(el("p", "lede", t.lede));
+    var cards = el("div", "cards");
+    t.cards.forEach(function (c) { cards.appendChild(el("div", "card", "<b>" + c[0] + "</b><span>" + c[1] + "</span>")); });
+    target.appendChild(cards);
+  }
+
   function render(code) {
     var t = dict(code) || dict("pl");
     if (!t) return;
     current = window.LANDING[code] ? code : "pl";
     host.innerHTML = "";
-    host.appendChild(el("p", "eyebrow", t.eyebrow));
-    host.appendChild(el("h1", null, t.h1));
-    host.appendChild(el("p", "lede", t.lede));
+    renderHeader(t, host);
+  }
 
-    var bar = el("div", "switchbar");
-    bar.appendChild(el("p", null, t.switchIntro));
-    var btn = el("button", "toggle");
-    btn.type = "button";
-    btn.setAttribute("aria-pressed", String(detailed));
-    btn.innerHTML = '<span class="track"><span class="knob"></span></span><span>' +
-      (detailed ? t.toggleOn : t.toggleOff) + "</span>";
-    btn.addEventListener("click", function () {
-      detailed = !detailed;
-      btn.setAttribute("aria-pressed", String(detailed));
-      host.classList.toggle("detailed", detailed);
-      btn.lastChild.textContent = detailed ? t.toggleOn : t.toggleOff;
-    });
-    bar.appendChild(btn);
-    host.appendChild(bar);
-
-    var cards = el("div", "cards");
-    t.cards.forEach(function (c) { cards.appendChild(el("div", "card", "<b>" + c[0] + "</b><span>" + c[1] + "</span>")); });
-    host.appendChild(cards);
-
+  // Pełny opis metody — do wnętrza aplikacji (po zalogowaniu).
+  function renderFull(code, target) {
+    var t = dict(code) || dict("pl");
+    if (!t || !target) return;
+    target.innerHTML = "";
+    target.classList.add("landing-doc", "detailed");
+    renderHeader(t, target);
     t.sections.forEach(function (s, i) {
       var sec = el("section");
       sec.appendChild(el("h2", null, '<span class="num">' + (i + 1) + "</span> " + s.h));
       s.b.forEach(function (b) { sec.appendChild(block(b)); });
-      host.appendChild(sec);
+      target.appendChild(sec);
     });
-    host.appendChild(el("p", "fine", t.closing));
-    host.classList.toggle("detailed", detailed);
+    target.appendChild(el("p", "fine", t.closing));
   }
+  window.LANDING_RENDER_FULL = renderFull;
+
+
+  // Wpięcie modułu „Metoda rozliczeń" do routingu (wzorzec z instructions.js).
+  var _prevOpen = window.openModule;
+  window.openModule = function (moduleName) {
+    if (moduleName === "methodology") {
+      var labels = (typeof getModuleLabels === "function") ? getModuleLabels() : {};
+      var item = labels.methodology;
+      var titleEl = document.getElementById("module-title");
+      if (titleEl && item) titleEl.textContent = item[1];
+      var descEl = document.getElementById("module-description");
+      if (descEl) descEl.textContent = "";
+      var content = document.getElementById("module-content");
+      if (content) {
+        content.innerHTML = "";
+        var box = document.createElement("div");
+        box.style.maxWidth = "900px";
+        content.appendChild(box);
+        var lang = (typeof currentLanguage !== "undefined" && currentLanguage) ? currentLanguage : (current || "pl");
+        renderFull(window.LANDING[lang] ? lang : "pl", box);
+      }
+      var modView = document.getElementById("module-view");
+      if (modView) modView.classList.add("active");
+      window._i18nRerender = function () { window.openModule("methodology"); };
+      return;
+    }
+    if (_prevOpen) return _prevOpen.apply(this, arguments);
+  };
 
   // podpięcie pod przełącznik języka aplikacji
   var appSetLanguage = window.setLanguage;

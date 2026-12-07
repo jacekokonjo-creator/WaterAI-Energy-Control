@@ -848,6 +848,7 @@
         users: ["🔐", "Użytkownicy i role", "Zarządzanie kontami i dostępem."],
         settings: ["⚙️", "Ustawienia", "Język, role i konfiguracja systemu."],
         instructions: ["📖", "Instrukcja", "Jak działa system i co robi każda rola."],
+        methodology: ["📘", "Metoda rozliczeń", "Jak mierzymy i rozliczamy oszczędności: wzory, dane, kroki."],
         salesHandbook: ["📕", "Podręcznik sprzedaży", "Scenariusze rozmów, prawo, obiekcje, kalkulator i akademia dla handlowców."],
         rolePreview: ["👁️", "Podgląd ról", "Zobacz aplikację oczami wybranej roli lub konkretnego użytkownika."],
         visibility: ["🔗", "Widoczność", "Udostępnianie dokumentów wybranym użytkownikom."],
@@ -873,6 +874,7 @@
         users: ["🔐", "Users and roles", "Account and access management."],
         settings: ["⚙️", "Settings", "Language, roles and system configuration."],
         instructions: ["📖", "Instructions", "How the system works and what each role does."],
+        methodology: ["📘", "Settlement method", "How we measure and settle savings: formulas, data, steps."],
         salesHandbook: ["📕", "Sales handbook", "Conversation scripts, law, objections, calculator and academy for sales reps."],
         rolePreview: ["👁️", "Role preview", "See the app through the eyes of a role or a specific user."],
         visibility: ["🔗", "Visibility", "Share documents with selected users."],
@@ -898,6 +900,7 @@
         users: ["🔐", "Benutzer und Rollen", "Verwaltung von Konten und Zugriff."],
         settings: ["⚙️", "Einstellungen", "Sprache, Rollen und Systemkonfiguration."],
         instructions: ["📖", "Anleitung", "Wie das System funktioniert und was jede Rolle tut."],
+        methodology: ["📘", "Abrechnungsmethode", "Wie wir Einsparungen messen und abrechnen: Formeln, Daten, Schritte."],
         salesHandbook: ["📕", "Vertriebshandbuch", "Gesprächsleitfäden, Recht, Einwände, Rechner und Akademie für den Vertrieb."],
         rolePreview: ["👁️", "Podgląd ról", "Zobacz aplikację oczami wybranej roli lub konkretnego użytkownika."],
         visibility: ["🔗", "Sichtbarkeit", "Dokumente für ausgewählte Benutzer freigeben."],
@@ -923,6 +926,7 @@
         users: ["🔐", "Uživatelé a role", "Správa účtů a přístupů."],
         settings: ["⚙️", "Nastavení", "Jazyk, role a konfigurace systému."],
         instructions: ["📖", "Návod", "Jak systém funguje a co dělá každá role."],
+        methodology: ["📘", "Metoda vyúčtování", "Jak měříme a vyúčtováváme úspory: vzorce, data, kroky."],
         salesHandbook: ["📕", "Prodejní příručka", "Scénáře rozhovorů, právo, námitky, kalkulačka a akademie pro obchodníky."],
         rolePreview: ["👁️", "Podgląd ról", "Zobacz aplikację oczami wybranej roli lub konkretnego użytkownika."],
         visibility: ["🔗", "Viditelnost", "Sdílení dokumentů vybraným uživatelům."],
@@ -948,6 +952,7 @@
         users: ["🔐", "Používatelia a roly", "Správa účtov a prístupov."],
         settings: ["⚙️", "Nastavenia", "Jazyk, roly a konfigurácia systému."],
         instructions: ["📖", "Návod", "Ako systém funguje a čo robí každá rola."],
+        methodology: ["📘", "Metóda vyúčtovania", "Ako meriame a vyúčtovávame úspory: vzorce, údaje, kroky."],
         salesHandbook: ["📕", "Predajná príručka", "Scenáre rozhovorov, právo, námietky, kalkulačka a akadémia pre obchodníkov."],
         rolePreview: ["👁️", "Podgląd ról", "Zobacz aplikację oczami wybranej roli lub konkretnego użytkownika."],
         visibility: ["🔗", "Viditeľnosť", "Zdieľanie dokumentov vybraným používateľom."],
@@ -973,6 +978,7 @@
         users: ["🔐", "Usuarios y roles", "Gestión de cuentas y accesos."],
         settings: ["⚙️", "Ajustes", "Idioma, roles y configuración del sistema."],
         instructions: ["📖", "Instrucciones", "Cómo funciona el sistema y qué hace cada rol."],
+        methodology: ["📘", "Método de liquidación", "Cómo medimos y liquidamos el ahorro: fórmulas, datos, pasos."],
         salesHandbook: ["📕", "Manual de ventas", "Guiones de conversación, legislación, objeciones, calculadora y academia para comerciales."],
         rolePreview: ["👁️", "Podgląd ról", "Zobacz aplikację oczami wybranej roli lub konkretnego użytkownika."],
         visibility: ["🔗", "Visibilidad", "Compartir documentos con usuarios seleccionados."],
@@ -998,6 +1004,7 @@
         users: ["🔐", "Benutzer und Rollen", "Verwaltung von Konten und Zugriff."],
         settings: ["⚙️", "Einstellungen", "Sprache, Rollen und Systemkonfiguration."],
         instructions: ["📖", "Anleitung", "Wie das System funktioniert und was jede Rolle tut."],
+        methodology: ["📘", "Abrechnungsmethode", "Wie wir Einsparungen messen und abrechnen: Formeln, Daten, Schritte."],
         salesHandbook: ["📕", "Vertriebshandbuch", "Gesprächsleitfäden, Recht, Einwände, Rechner und Akademie für den Vertrieb."],
         rolePreview: ["👁️", "Podgląd ról", "Zobacz aplikację oczami wybranej roli lub konkretnego użytkownika."],
         visibility: ["🔗", "Sichtbarkeit", "Dokumente für ausgewählte Benutzer freigeben."],
@@ -1006,11 +1013,11 @@
     };
 
     const roleModules = {
-      admin:              ["calendar", "clients", "objects", "simulation", "readings", "measurements", "analyses", "reports", "invoicing", "visibility", "users", "settings", "instructions", "salesHandbook", "rolePreview"],
-      backOffice:         ["calendar", "clients", "objects", "simulation", "readings", "invoicing", "reports", "visibility", "users", "instructions", "salesHandbook"],
-      energyAnalyst:      ["calendar", "objects", "simulation", "readings", "measurements", "analyses", "reports", "visibility", "instructions", "salesHandbook"],
-      salesRepresentative:["calendar", "clients", "objects", "simulation", "readings", "reports", "instructions"],
-      client:             ["myObjects", "myReadings", "myMeasurements", "myReports", "myInvoices", "instructions"]
+      admin:              ["calendar", "clients", "objects", "simulation", "readings", "measurements", "analyses", "reports", "invoicing", "visibility", "users", "settings", "instructions", "methodology", "salesHandbook", "rolePreview"],
+      backOffice:         ["calendar", "clients", "objects", "simulation", "readings", "invoicing", "reports", "visibility", "users", "instructions", "methodology", "salesHandbook"],
+      energyAnalyst:      ["calendar", "objects", "simulation", "readings", "measurements", "analyses", "reports", "visibility", "instructions", "methodology", "salesHandbook"],
+      salesRepresentative:["calendar", "clients", "objects", "simulation", "readings", "reports", "instructions", "methodology"],
+      client:             ["myObjects", "myReadings", "myMeasurements", "myReports", "myInvoices", "instructions", "methodology"]
     };
 
     const taskRoles = ["BACK_OFFICE", "ENERGY_ANALYST", "CLIENT"];
@@ -1679,7 +1686,7 @@
 <script src="js/modules/occupancy.js?v=1786574000"></script>
 <script src="js/modules/i18n-occupancy.js?v=1786570000"></script>
 <script src="js/modules/i18n-oferta.js?v=1787183000"></script>
-  <script src="js/landing.js"></script>
+  <script src="js/landing.js?v=1788100000"></script>
 </body>
 </html>
 
