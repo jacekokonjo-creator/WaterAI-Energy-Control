@@ -70,12 +70,16 @@
 
   // ── dane: faktury / odczyty zużycia ──────────────────────────────────────
   function readings(c, o) {
-    if (!window.ReadingsModule) return { rows: [], skipped: [] };
+    if (!window.ReadingsModule) return { rows: [], skipped: [], dupes: 0 };
     const unitOut = o.energyUnit || 'GJ';
-    const skipped = [];
+    const skipped = [], seen = {}; let dupes = 0;
     const rows = ReadingsModule.findByObject(o.id)
       .filter(r => r.valueType === 'CONSUMPTION' && r.periodFrom && r.periodTo)
       .filter(r => (c.sources || []).indexOf(r.dataSource || 'INVOICE') >= 0)
+      .filter(r => {   // ten sam okres i ta sama wartość wpisane kilka razy liczymy raz
+        const k = [String(r.periodFrom).slice(0, 10), String(r.periodTo).slice(0, 10), Number(r.value), r.unit].join('|');
+        if (seen[k]) { dupes++; return false; } seen[k] = true; return true;
+      })
       .map(r => {
         const q = E.convert(Number(r.value || 0), r.unit || unitOut, unitOut);
         if (q == null) { skipped.push(r); return null; }
@@ -86,7 +90,7 @@
       })
       .filter(Boolean)
       .sort((a, b) => a.from.localeCompare(b.from));
-    return { rows, skipped, unit: unitOut };
+    return { rows, skipped, dupes, unit: unitOut };
   }
 
   function extraKeys(c) { return EXTRA.filter(x => c.flags[x.key]); }
@@ -416,6 +420,7 @@
     if (!o) { host.innerHTML = objectPicker(); return; }
     const r = compute();
     const skipped = r.data.skipped.length ? `<div style="font-size:13px;color:#B5562B;margin-bottom:12px;">⚠ Pominięto ${r.data.skipped.length} pomiar(ów) w jednostce, której nie da się przeliczyć na ${esc(r.data.unit)} (np. m³ bez przelicznika).</div>` : '';
+    const dup = r.data.dupes ? `<div style="font-size:13px;color:#B5562B;margin-bottom:12px;">⚠ W Pomiarach jest ${r.data.dupes} zdublowanych wpisów (ten sam okres i ta sama wartość) — każdy liczę raz.</div>` : '';
     host.innerHTML = `<div style="max-width:1180px;">
       <div class="st-noprint" style="display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:14px;flex-wrap:wrap;">
         <div style="font-size:18px;font-weight:600;">🧮 ${esc(o.name)}</div>
@@ -424,7 +429,7 @@
           <button class="small-button" onclick="SettlementUI.pick('')">Zmień obiekt</button>
         </div>
       </div>
-      ${skipped}${settingsCard(r)}
+      ${skipped}${dup}${settingsCard(r)}
       <div id="st-print">
         ${modelCard(r)}${resultCard(r)}${regressionCard(r)}
         <div style="font-size:11px;color:var(--color-text-secondary,#6b7b8a);">Metodyka: stopniodni dobowe SD = Σ max(0; Ti − td); ${r.isTym ? 'proporcja stopniodni okresu referencyjnego' : 'model IPMVP Q = a·n + b·SD z faktur okresu referencyjnego, progi jakości ASHRAE Guideline 14'}. Temperatury: ${esc(r.c.tempsSource || '—')}.</div>
