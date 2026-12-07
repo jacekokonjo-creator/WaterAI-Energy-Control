@@ -5,7 +5,7 @@ title: "WaterAI Energy Control — medición y liquidación de ahorros energéti
 desc: "Cómo medimos y liquidamos los ahorros de energía: corrección al Año Meteorológico Típico y regresión lineal como comprobación. Acceso al panel Energy Control.",
 eyebrow: "Energy Control · método de medición y liquidación",
 h1: "Ahorro de energía sin inversión propia",
-lede: "Usted paga únicamente por la energía que realmente se ahorra — medida en el contador, corregida por el efecto del clima y confirmada por un segundo método independiente. Antes de empezar preparamos una simulación basada en sus costes reales.",
+lede: "Usted paga únicamente por la energía que realmente se ahorra — medida en el contador y corregida por el efecto del clima. Antes de empezar preparamos una simulación basada en sus costes reales.",
 switchIntro: "<strong>¿Quiere saber exactamente cómo calculamos?</strong> Al activar los detalles se despliega en esta página la descripción completa del método: fórmulas, fuentes de datos, orden de los pasos de liquidación y el modelo de regresión.",
 toggleOff: "Información detallada",
 toggleOn: "Ocultar detalles",

@@ -5,7 +5,7 @@ title: "WaterAI Energy Control — system pomiaru i rozliczania oszczędności e
 desc: "Jak mierzymy i rozliczamy oszczędności energii: korekta na Typowy Rok Meteorologiczny i kontrolna regresja liniowa. Logowanie do panelu Energy Control.",
 eyebrow: "Energy Control · metoda pomiaru i rozliczania",
 h1: "Oszczędność energii bez inwestycji własnej",
-lede: "Płacą Państwo wyłącznie za energię, którą uda się realnie zaoszczędzić — odmierzoną z licznika, skorygowaną o wpływ pogody i potwierdzoną drugą, niezależną metodą. Przed startem przygotujemy symulację opartą na Państwa rzeczywistych kosztach.",
+lede: "Płacą Państwo wyłącznie za energię, którą uda się realnie zaoszczędzić — odmierzoną z licznika i skorygowaną o wpływ pogody. Przed startem przygotujemy symulację opartą na Państwa rzeczywistych kosztach.",
 switchIntro: "<strong>Chcą Państwo wiedzieć dokładnie, jak liczymy?</strong> Włączenie szczegółów rozwija na tej stronie pełny opis metody: wzory, źródła danych, kolejność kroków rozliczenia i model regresji.",
 toggleOff: "Szczegółowe informacje",
 toggleOn: "Ukryj szczegóły",

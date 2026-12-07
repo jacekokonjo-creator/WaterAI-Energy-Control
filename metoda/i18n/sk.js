@@ -5,7 +5,7 @@ title: "WaterAI Energy Control — meranie a zúčtovanie energetických úspor"
 desc: "Ako meriame a zúčtovávame energetické úspory: korekcia na Typický meteorologický rok a kontrolná lineárna regresia. Prihlásenie do panela Energy Control.",
 eyebrow: "Energy Control · metóda merania a zúčtovania",
 h1: "Úspora energie bez vlastnej investície",
-lede: "Platíte výhradne za energiu, ktorú sa reálne podarí ušetriť — odmeranú z meradla, očistenú o vplyv počasia a potvrdenú druhou, nezávislou metódou. Pred štartom pripravíme simuláciu na základe vašich skutočných nákladov.",
+lede: "Platíte výhradne za energiu, ktorú sa reálne podarí ušetriť — odmeranú z meradla a očistenú o vplyv počasia. Pred štartom pripravíme simuláciu na základe vašich skutočných nákladov.",
 switchIntro: "<strong>Chcete vedieť presne, ako počítame?</strong> Zapnutím podrobností sa na tejto stránke rozvinie úplný opis metódy: vzorce, zdroje údajov, poradie krokov zúčtovania a regresný model.",
 toggleOff: "Podrobné informácie",
 toggleOn: "Skryť podrobnosti",

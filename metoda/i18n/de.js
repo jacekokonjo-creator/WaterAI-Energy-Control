@@ -5,7 +5,7 @@ title: "WaterAI Energy Control — Messung und Abrechnung von Energieeinsparunge
 desc: "Wie wir Energieeinsparungen messen und abrechnen: Korrektur auf das Typische Meteorologische Jahr und eine lineare Regression als Gegenprobe. Anmeldung zum Energy-Control-Panel.",
 eyebrow: "Energy Control · Mess- und Abrechnungsmethode",
 h1: "Energie sparen ohne eigene Investition",
-lede: "Sie zahlen ausschließlich für Energie, die tatsächlich eingespart wird — am Zähler gemessen, um den Wettereinfluss bereinigt und durch eine zweite, unabhängige Methode bestätigt. Vor dem Start erstellen wir eine Simulation auf Basis Ihrer tatsächlichen Kosten.",
+lede: "Sie zahlen ausschließlich für Energie, die tatsächlich eingespart wird — am Zähler gemessen und um den Wettereinfluss bereinigt. Vor dem Start erstellen wir eine Simulation auf Basis Ihrer tatsächlichen Kosten.",
 switchIntro: "<strong>Sie möchten genau wissen, wie wir rechnen?</strong> Mit den Details öffnet sich auf dieser Seite die vollständige Beschreibung der Methode: Formeln, Datenquellen, die Reihenfolge der Abrechnungsschritte und das Regressionsmodell.",
 toggleOff: "Ausführliche Informationen",
 toggleOn: "Details ausblenden",
