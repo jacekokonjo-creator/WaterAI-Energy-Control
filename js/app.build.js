@@ -824,6 +824,7 @@ function viewObject(id) {
           </h2>
         </div>
         <div style="display:flex;gap:8px;">
+          <button class="small-button" onclick="openSettlement(${obj.id})">🧮 Rozliczenie</button>
           <button class="small-button" onclick="showObjectForm=true;editingObjectId=null;editObject(${obj.id})">✏️ Edytuj</button>
           <button class="small-button" onclick="openModule('objects')">← Wróć</button>
         </div>

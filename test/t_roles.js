@@ -92,8 +92,8 @@ ok('salesRep ma Klientów i Obiekty (dodaje je)',
    RM.salesRepresentative.includes('clients') && RM.salesRepresentative.includes('objects'));
 
 // Klient — rola ZEWNĘTRZNA, tylko własne dane
-const clientOwn = RM.client.every(k => k.startsWith('my') || k === 'instructions');
-ok('klient ma wyłącznie moduły "my*" + Instrukcja', clientOwn, RM.client.join(','));
+const clientOwn = RM.client.every(k => k.startsWith('my') || k === 'instructions' || k === 'methodology');   // methodology = opis metody (tylko tekst)
+ok('klient ma wyłącznie moduły "my*" + Instrukcja + Metoda rozliczeń', clientOwn, RM.client.join(','));
 ok('klient NIE ma Widoczności', !RM.client.includes('visibility'));
 ok('klient NIE ma Analiz', !RM.client.includes('analyses'));
 ok('klient NIE ma Użytkowników', !RM.client.includes('users'));
