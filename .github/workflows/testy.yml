@@ -61,3 +61,6 @@ jobs:
 
       - name: Test ekranu Rozliczenie
         run: node test/t_settlement_ui.js
+
+      - name: Test pobierania forHeat (agregacja, idempotentny zapis)
+        run: node test/t_forheat.js
