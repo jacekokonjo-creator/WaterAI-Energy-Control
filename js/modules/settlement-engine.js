@@ -126,7 +126,7 @@
     if (m.r2 < THRESHOLDS.r2) notes.push('R² < 0,75');
     if (m.cv != null && m.cv > THRESHOLDS.cv) notes.push('CV > 15 %');
     if (m.nmbe != null && Math.abs(m.nmbe) > THRESHOLDS.nmbe) notes.push('|NMBE| > 5 %');
-    if (m.b <= 0) notes.push('część pogodowa b ≤ 0');
+    if (m.b != null && m.b <= 0) notes.push('część pogodowa b ≤ 0');
     return { ok: notes.length === 0, notes };
   }
 

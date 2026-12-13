@@ -45,6 +45,8 @@ ok('awaria w grudniu: zwrot 6 000 zł', near(s2.balance, -6000, 1), s2.balance);
 const ratio = { ratio: 5000 / 680 };
 const t = E.baseline(ratio, 'TYM', { n: 31, sd: 620 });
 ok('TYM/proporcja: Qbez 4 559 GJ (slajd 25)', near(t, 4559, 0.5), t);
+const fr = E.fitRatio(ref);
+ok('TYM: jakość bez fałszywego „b ≤ 0” (b nie istnieje w proporcji)', E.quality(fr).ok, E.quality(fr).notes.join(', '));
 
 // Stopniodni dobowe: max(0; Ti − td), brakujące doby raportowane
 const temps = { '2026-01-01': -2.0, '2026-01-02': -3.1, '2026-01-03': 22 };

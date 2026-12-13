@@ -1,0 +1,116 @@
+{
+  "tytul": "Przykład: rozliczenie oszczędności IPMVP C",
+  "data": "2026-12-13",
+  "autor": "WaterAI Energy Control",
+  "wstep": "Przykład z metodyki „Jak mierzymy zimno i jak liczymy oszczędność” (Hotel ABC, slajdy 10–24). Dane fikcyjne, służą do sprawdzenia generatora.",
+  "obiekty": [
+    {
+      "nazwa": "Hotel ABC (przykład z metodyki)",
+      "klient": "Klient przykładowy",
+      "jednostka": "GJ",
+      "waluta": "zł",
+      "metoda": "IPMVP_C",
+      "ti": 20,
+      "udzial": 0.5,
+      "cena": 80,
+      "zrodloTemperatur": "stopniodni okresów z metodyki (Ti 20 °C)",
+      "referencja": [
+        {
+          "od": "2024-10-01",
+          "do": "2024-10-31",
+          "sd": 310,
+          "q": 2518
+        },
+        {
+          "od": "2024-11-01",
+          "do": "2024-11-30",
+          "sd": 450,
+          "q": 3072
+        },
+        {
+          "od": "2024-12-01",
+          "do": "2024-12-31",
+          "sd": 600,
+          "q": 4542
+        },
+        {
+          "od": "2025-01-01",
+          "do": "2025-01-31",
+          "sd": 680,
+          "q": 5000
+        },
+        {
+          "od": "2025-02-01",
+          "do": "2025-02-28",
+          "sd": 560,
+          "q": 4184
+        },
+        {
+          "od": "2025-03-01",
+          "do": "2025-03-31",
+          "sd": 480,
+          "q": 3684
+        },
+        {
+          "od": "2025-04-01",
+          "do": "2025-04-30",
+          "sd": 330,
+          "q": 2574
+        }
+      ],
+      "rozliczenie": [
+        {
+          "od": "2025-10-01",
+          "do": "2025-10-31",
+          "sd": 290,
+          "q": 1617
+        },
+        {
+          "od": "2025-11-01",
+          "do": "2025-11-30",
+          "sd": 430,
+          "q": 2259
+        },
+        {
+          "od": "2025-12-01",
+          "do": "2025-12-31",
+          "sd": 560,
+          "q": 2918
+        },
+        {
+          "od": "2026-01-01",
+          "do": "2026-01-31",
+          "sd": 620,
+          "q": 3212
+        },
+        {
+          "od": "2026-02-01",
+          "do": "2026-02-28",
+          "sd": 520,
+          "q": 2724
+        },
+        {
+          "od": "2026-03-01",
+          "do": "2026-03-31",
+          "sd": 450,
+          "q": 2345
+        },
+        {
+          "od": "2026-04-01",
+          "do": "2026-04-30",
+          "sd": 300,
+          "q": 1650
+        },
+        {
+          "od": "2026-05-01",
+          "do": "2026-05-31",
+          "sd": 120,
+          "q": null
+        }
+      ],
+      "uwagi": [
+        "Maj 2026 bez odczytu — pokazany jako prognoza zużycia bazowego, poza rozliczeniem."
+      ]
+    }
+  ]
+}
