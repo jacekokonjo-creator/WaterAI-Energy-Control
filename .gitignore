@@ -14,3 +14,7 @@ Thumbs.db
 
 # Logi
 *.log
+
+# Zależności (instalowane lokalnie, np. jsdom do testów)
+node_modules/
+__pycache__/
